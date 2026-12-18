@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-17T09:01:20.737290Z",
+  "geradoEm": "2026-12-18T08:58:46.126918Z",
   "totalGeral": 73,
   "totaisNiveis": {
     "Mestrado Acadêmico": 13,
@@ -47,6 +47,10 @@
       "total": 1
     },
     {
+      "nome": "UCSal",
+      "total": 1
+    },
+    {
       "nome": "CAMPINAGRANDE",
       "total": 1
     },
@@ -60,10 +64,6 @@
     },
     {
       "nome": "ESTUDE",
-      "total": 1
-    },
-    {
-      "nome": "UCSal",
       "total": 1
     }
   ]
