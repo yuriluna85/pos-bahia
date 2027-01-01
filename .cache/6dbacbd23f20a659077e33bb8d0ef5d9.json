@@ -1,0 +1,19 @@
+{
+  "statusCode": 200,
+  "headers": {
+    "access-control-allow-origin": "*",
+    "x-ratelimit-limit": "25",
+    "x-ratelimit-remaining": "24",
+    "x-ratelimit-reset": "1798799290",
+    "content-type": "application/json; charset=utf-8",
+    "x-cloud-trace-context": "4d44f5ab0d5d5c93f88b4c3717ee0c33",
+    "set-cookie": "GAESA=CrYBMDA1ODkyNTdlYjE2YTVkZGE5YjM2MTQzMTgxMDNkY2RhZWQ1ZDZlYTdiZThhNjEyOWFlMGFjYmRmOTVmOGY1YWExMmRiMTk0NmM2MzYzMzQxOWY4MGUyMmU1NTYyMjc1NDU2OGM4ZmMxYjBlMDQxNWMyNTcxZjQ5YzMwOGYwNjcxNjJhMTY5NmQyODU4MWZjZDAyOTYwOGNlZjcwZTA1Y2JjNjNkNDc1NDcwM2M4YTJmNTgxYmUQ48qrhq00; expires=Sun, 31-Jan-2027 10:28:07 GMT; path=/",
+    "date": "Fri, 01 Jan 2027 10:28:07 GMT",
+    "server": "Google Frontend",
+    "Content-Length": "684",
+    "via": "1.1 google",
+    "Alt-Svc": "h3=\":443\"; ma=2592000",
+    "Connection": "close"
+  },
+  "data": "{\"searchParameters\":{\"q\":\"site:.gov.br OR site:.org.br \\\"processo seletivo\\\" \\\"lato sensu\\\" \\\"especialização\\\" \\\"ead\\\" 2027\",\"gl\":\"br\",\"hl\":\"pt-br\",\"type\":\"search\",\"engine\":\"google\"},\"organic\":[{\"title\":\"Inscrições abertas para especialização em Finanças ...\",\"link\":\"https://www.tce.mg.gov.br/Inscricoes-abertas-para-especializacao-em-Financas-Publicas-a-distancia-.html/Noticia/1111629333\",\"displayedLink\":\"https://www.tce.mg.gov.br › Noticia\",\"snippet\":\"... especialização ... processo seletivo para o Curso de Pós-Graduação Lato Sensu em Finanças Públicas, na modalidade de educação a distância (EaD) ...\",\"date\":\"13 de nov. de 2026\",\"position\":1}],\"credits\":1}"
+}
